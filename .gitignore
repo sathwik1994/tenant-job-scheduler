@@ -1,0 +1,17 @@
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+
+# Local
+Matillion_SeniorsoftwareEngineerTakehomeTest-Billing.docx
+docs/
